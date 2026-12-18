@@ -1,0 +1,6 @@
+{
+ "긍정":["Great moves on this one", "Her vocals are stunning", "I love the bridge", "Slayed it again", "That outfit is fire", "The lighting is magical", "Qué voz increíble", "El baile es genial", "この曲が大好き", "声が最高"],
+ "부정":["The zoom makes me dizzy", "The performance was disappointing", "The editing is a mess", "The sound is too loud", "I hate these transitions", "Not a fan of this chorus", "Qué cámara tan mala", "Es demasiado rápido", "編集が微妙", "この部分は残念"],
+ "중립":["What year was this?", "Who sings the first verse?", "Is there a live version?", "Here from the radio", "The chorus starts at 0:30", "Who did the choreography?", "¿Quién canta aquí?", "¿Hay más canciones?", "何年の曲ですか", "この人は誰ですか"],
+ "복합":["Great styling but awful sound", "I like the beat but hate the cuts", "Perfect moves but shaky camera", "The voice is amazing yet the music is too loud", "Love the outfits but the cuts are rushed", "Cool dance but I can’t follow the camera", "Me encanta la voz pero odio el video", "Baile genial pero cámara mala", "歌声が最高だけど照明は残念", "衣装が好きだけど編集は微妙"]
+}
