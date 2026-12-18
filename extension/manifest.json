@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "FanPoint",
+  "description": "지금 보는 영상의 외국어 댓글을 장면별로 읽습니다.",
+  "version": "1.0.0",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "sidePanel",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ],
+  "action": {
+    "default_title": "FanPoint 열기"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwDhx+RHCQ0bRhkiGja5xs/LOCy5TddTCaB/Trpx5eOhNK4t6hmLFRsy14jUpTPUESMfVOof4GV63I1TZheJDJB1asCaD3GZ1zukhAN7crnL1wNg+lvas2+n3rB50ttN7Ui2+D9ZFasYaG/RlC78JO4g3bimArBuTF+QFqTcvmMUa8o3Yd2/HREkIQ3LTco1F7i0Ut/79QuJmIBdim/5IU+8OS25mVYz0o7A/j2rRkVdY7nmJeey4ew5jieV8qbE2R5TveG0Cq0UjjCZ3RYwsT11iQIT2hIFoSVPFDPQDPzzPGsryVsMrYBLWZWstq34CtbVZZDvc2x2XiSezlXiZXwIDAQAB"
+}
