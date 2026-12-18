@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FanPoint</title><link rel="stylesheet" href="panel.css"></head>
+<body>
+<header><div class="brand">Fan<span>Point</span></div><small id="engine">외국어 댓글 분석</small></header>
+<section>
+<div class="row">
+<select aria-label="분석할 영상" id="source">
+<option value="">현재 YouTube 영상</option>
+<option value="bts">예제 · BTS</option>
+<option value="ateez">예제 · ATEEZ</option>
+<option value="rescene">예제 · RESCENE</option>
+</select>
+<button id="analyze" class="primary">분석하기</button>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+</section>
+<div id="empty"><p class="hero">다들 어느 장면에서<br>다시 돌려 봤을까?</p>
+<p>영상을 열고 댓글을 조금 내려 보세요. 지금까지 불러온 댓글을 최대 500개까지 읽습니다.</p>
+<p class="note">예제를 선택하면 직접 만든 연습용 댓글로 기능을 살펴볼 수 있어요.</p></div>
+<main id="report" hidden>
+<h1 id="song"></h1><p class="note" id="meta"></p>
+<section><h2>댓글 분위기</h2><div class="bars" id="bars"></div><div class="key" id="key"></div></section>
+<section><h2>팬들이 주목한 장면</h2><div id="moments"></div></section>
+<section><h2>자주 나온 이야기</h2><div id="topics"></div></section>
+<section><h2>댓글에 물어보기</h2>
+<form id="ask"><input id="question" required maxlength="240" aria-label="질문" placeholder="어떤 점이 아쉬웠대요?"><button class="primary">질문</button></form>
+<div id="answer" role="status"></div></section>
+<footer><small>현재 표본에 한정한 결과</small><button id="reset">분석 지우기</button></footer>
+</main>
+<script type="module" src="panel.js"></script>
+</body></html>
