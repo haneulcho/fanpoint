@@ -90,9 +90,14 @@ python -m backend.cli --offline --sample rescene --question "1:32 보컬 반응�
 활성화한 Python 가상환경에서 실행합니다.
 
 ```sh
-python -m pip install pytest httpx
+python -m pip install pytest httpx ruff mypy
 python -m pytest -q
 python -m tests.benchmark
+python -m ruff check backend tests
+python -m ruff format --check backend tests
+python -m mypy backend
 ```
+
+Ruff로 코드 형식과 import 순서를 점검하고, mypy로 Python 3.12 서버와 CLI의 타입을 검사합니다. 검사 기준은 [pyproject.toml](pyproject.toml)에 있습니다.
 
 벤치마크는 직접 분류한 40개 문장과 연습용 입력 100개를 사용해 로컬 사전을 평가합니다. Chrome 통합 테스트는 별도로 Node.js와 Playwright의 Chromium을 설치한 뒤 연습 모드 서버를 실행하고 `node tests/browser.cjs`로 확인합니다.
